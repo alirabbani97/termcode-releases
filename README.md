@@ -1,2 +1,86 @@
-# termcode-releases
-Windows builds of termcode (downloads only; installed copies update from here)
+# termcode: a native desktop app for Claude Code on Windows
+
+**termcode** is a fast, lightweight desktop app for working with [Claude Code](https://code.claude.com), Anthropic's AI coding agent. It shows your Claude Code sessions as a clean chat with permission cards, a steps sidebar and live usage limits. Your workspaces, terminal tabs and Claude's own screen are all in one window. It's written in Rust and drawn on the GPU, not Electron, so it starts quickly and stays light.
+
+[![Download for Windows](https://img.shields.io/badge/Download-termcode--setup.exe-2ea44f?style=for-the-badge&logo=windows)](https://github.com/alirabbani97/termcode-releases/releases/download/windows-latest-build/termcode-setup.exe)
+[![Latest build](https://img.shields.io/github/release-date/alirabbani97/termcode-releases?label=latest%20build&style=for-the-badge)](https://github.com/alirabbani97/termcode-releases/releases/latest)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
+
+> ⭐ **If termcode is useful to you, please star this repo**, and **watch it** (Watch → Custom → Releases) to hear about new builds. Stars help other Claude Code users find it.
+
+---
+
+## Install (Windows 10 and 11, 64-bit)
+
+1. Download **[termcode-setup.exe](https://github.com/alirabbani97/termcode-releases/releases/download/windows-latest-build/termcode-setup.exe)** and run it.
+2. If Windows says *"Windows protected your PC"*, choose **More info**, then **Run anyway**. The app isn't code-signed yet.
+3. The setup wizard checks what you have, and offers to install whatever is missing:
+   - **Claude Code** (required). Setup can run Anthropic's official installer for you.
+   - **Node.js** (optional). It runs [ccstatusline](https://github.com/sirmalloc/ccstatusline), the status line inside Claude in Native tabs, which shows the model, context used, usage limits, git branch and lines changed.
+4. Open termcode and start a Claude tab. The first time, Claude asks you to sign in with your Claude account.
+
+No admin rights are needed: termcode installs for your user only. Prefer no installer? Use **[termcode-windows-x64.zip](https://github.com/alirabbani97/termcode-releases/releases/download/windows-latest-build/termcode-windows-x64.zip)**, the portable copy: unzip it anywhere you can write to and run `termcode.exe`.
+
+**Updates are automatic.** When a new build is out, an **Update** button appears in the tab row. Click it, then **Restart now**.
+
+---
+
+## Features
+
+### Claude Code as a chat (Chat view)
+- **A readable conversation.** Claude's replies with Markdown, tables, syntax-highlighted code and diffs, in a centred column.
+- **Steps, not noise.** The tool calls of each turn (commands, reads, edits, searches) fold into one line, such as *"14 steps · 6 commands, 4 reads, 2 edits"*. The **Steps** sidebar lists them newest first.
+- **Permission cards.** When Claude asks to run a command, edit a file, ask a question or approve a plan, you answer on a card. The full command is always shown, and keys are ignored for a moment after a card appears so nothing is approved by accident.
+- **Background tasks at a glance.** Commands and agents Claude runs in the background show above the input, with how long they've run, plus **Show** and **Stop**.
+- **Model, effort and permission mode** pickers. Shift+Tab cycles the mode, as in Claude Code.
+- **A rich input box.** `/` commands, `@` file mentions, Tab completion from the conversation, prompt history (↑ ↓), and paste images and screenshots straight in (Ctrl+V).
+- **Rewind.** Take the conversation, the code, or both back to any earlier message.
+- **Resume any session.** A searchable list of your past Claude Code sessions for the folder.
+- **Find** (Ctrl+F) across the chat and its steps, plus copy and pin on any message.
+
+### Claude's own screen, one click away (Native view)
+- Every Claude tab switches between **Chat | Native**. Native is Claude Code's own terminal interface, with mouse-wheel scrolling and image paste.
+- **ccstatusline** status line built in, with a ready-made layout. Customize it from Settings.
+- Native tabs tell you when Claude **needs you** (a permission or question) or **finished**. A mark appears on the exact tab, with a sound and a Windows notification.
+
+### Workspaces and terminals
+- **Workspaces**: one per project folder, each with any number of tabs: Claude sessions and real terminal tabs (PowerShell, cmd and others). Sessions keep running when you switch.
+- **Colour-coded workspaces**, and badges when a background workspace is waiting on you.
+- **Resource monitor**: CPU, RAM, GPU and VRAM per workspace. A Resources view shows every process each tab started, with *End process*.
+- Folder, repo and git branch in each tab's header.
+
+### Sidebar
+- **Usage**: your 5-hour session and weekly limits with reset times (24-hour or AM/PM), and the context window used by each tab. The status bar adds the model, effort and session cost.
+- **By the way**: ask side questions about a session without adding anything to it.
+- **Pins**, **Notes** and **Assets**: snippets you keep, notes for a tab or a whole workspace, and the images and files you attached or Claude made.
+
+### Everything else
+- **Notifications**: sounds when Claude needs you (repeating until you're back) and a chime when a reply finishes in a tab you aren't looking at, plus Windows notifications.
+- **Command palette** (Ctrl+Shift+P), VS Code-style shortcuts, and a built-in guide (press `?`).
+- **Themes**: termcode (high-contrast black and white), Claude Light and Claude Dark. Whole-UI zoom too.
+- A **Markdown viewer and editor**, and clickable file paths.
+- **Automatic updates** from this page.
+
+---
+
+## Requirements
+
+- Windows 10 or 11, 64-bit.
+- [Claude Code](https://code.claude.com/docs/en/setup) and a Claude account. The setup wizard can install Claude Code.
+- Optional: [Node.js](https://nodejs.org) for ccstatusline. The setup wizard can install it.
+
+## Your data
+
+Workspaces and settings live in `%APPDATA%\termcode`. Uninstalling (Windows Settings → Apps → termcode) leaves them in place. If termcode doesn't open, the reason is in `%APPDATA%\termcode\termcode.log`.
+
+## Feedback
+
+Found a bug, or have an idea? **[Open an issue](https://github.com/alirabbani97/termcode-releases/issues)**. All feedback is welcome, and it shapes what comes next.
+
+## License
+
+termcode is released under the [Apache License 2.0](LICENSE). It ships Microsoft's ConPTY (`conpty.dll`, `OpenConsole.exe`, MIT licence, [microsoft/terminal](https://github.com/microsoft/terminal)).
+
+termcode is an independent project. It is not made by, affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.
+
+<sub>Keywords: Claude Code GUI, Claude Code desktop app, Claude Code for Windows, Claude Code client, AI coding agent, Anthropic Claude, agentic coding, terminal for Claude Code, ccstatusline, Claude Code usage limits.</sub>
