@@ -2,8 +2,8 @@
 
 **termcode** is a fast, lightweight desktop app for working with [Claude Code](https://code.claude.com), Anthropic's AI coding agent. It shows your Claude Code sessions as a clean chat with permission cards, a steps sidebar and live usage limits. Your workspaces, terminal tabs and Claude's own screen are all in one window. It's written in Rust and drawn on the GPU, not Electron, so it starts quickly and stays light.
 
-[![Download for Windows](https://img.shields.io/badge/Download-termcode--setup.exe-2ea44f?style=for-the-badge&logo=windows)](https://github.com/alirabbani97/termcode-releases/releases/download/windows-latest-build/termcode-setup.exe)
-[![Latest build](https://img.shields.io/github/release-date/alirabbani97/termcode-releases?label=latest%20build&style=for-the-badge)](https://github.com/alirabbani97/termcode-releases/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download-termcode--setup.exe-2ea44f?style=for-the-badge&logo=windows)](https://github.com/alirabbani97/termcode-releases/releases/latest/download/termcode-setup.exe)
+[![Latest version](https://img.shields.io/github/v/release/alirabbani97/termcode-releases?label=latest&style=for-the-badge)](https://github.com/alirabbani97/termcode-releases/releases/latest)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](LICENSE)
 
 > ⭐ **If termcode is useful to you, please star this repo**, and **watch it** (Watch → Custom → Releases) to hear about new builds. Stars help other Claude Code users find it.
@@ -12,16 +12,16 @@
 
 ## Install (Windows 10 and 11, 64-bit)
 
-1. Download **[termcode-setup.exe](https://github.com/alirabbani97/termcode-releases/releases/download/windows-latest-build/termcode-setup.exe)** and run it.
+1. Download **[termcode-setup.exe](https://github.com/alirabbani97/termcode-releases/releases/latest/download/termcode-setup.exe)** and run it.
 2. If Windows says *"Windows protected your PC"*, choose **More info**, then **Run anyway**. The app isn't code-signed yet.
 3. The setup wizard checks what you have, and offers to install whatever is missing:
    - **Claude Code** (required). Setup can run Anthropic's official installer for you.
    - **Node.js** (optional). It runs [ccstatusline](https://github.com/sirmalloc/ccstatusline), the status line inside Claude in Native tabs, which shows the model, context used, usage limits, git branch and lines changed.
 4. Open termcode and start a Claude tab. The first time, Claude asks you to sign in with your Claude account.
 
-No admin rights are needed: termcode installs for your user only. Prefer no installer? Use **[termcode-windows-x64.zip](https://github.com/alirabbani97/termcode-releases/releases/download/windows-latest-build/termcode-windows-x64.zip)**, the portable copy: unzip it anywhere you can write to and run `termcode.exe`.
+No admin rights are needed: termcode installs for your user only. Prefer no installer? Use **[termcode-windows-x64.zip](https://github.com/alirabbani97/termcode-releases/releases/latest/download/termcode-windows-x64.zip)**, the portable copy: unzip it anywhere you can write to and run `termcode.exe`.
 
-**Updates are automatic.** When a new build is out, an **Update** button appears in the tab row. Click it, then **Restart now**.
+**Updates are automatic.** Every release has a version number (see the [changelog](CHANGELOG.md) for what each one brought). When a new version is out, an **Update** button appears in the tab row. Click it, then **Restart now**. Settings → About termcode shows the version you have.
 
 ---
 
@@ -59,7 +59,7 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **Command palette** (Ctrl+Shift+P), VS Code-style shortcuts, and a built-in guide (press `?`).
 - **Themes**: termcode (high-contrast black and white), Claude Light and Claude Dark. Whole-UI zoom too.
 - A **Markdown viewer and editor**, and clickable file paths.
-- **Automatic updates** from this page.
+- **Automatic updates** from this page, each a numbered version with a [changelog](CHANGELOG.md).
 
 ---
 
