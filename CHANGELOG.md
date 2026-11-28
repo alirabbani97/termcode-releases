@@ -3,6 +3,10 @@
 Every termcode for Windows version, newest first. Downloads: https://github.com/alirabbani97/termcode-releases/releases
 
 
+## 0.1.1 (2026-11-28)
+
+- Setup: the "without Node.js" note only when Node.js is missing; versioning rule
+
 ## 0.1.0 (2026-11-28)
 
 First versioned release. Recent changes:
@@ -22,4 +26,3 @@ First versioned release. Recent changes:
 - Chat: each turn's steps behind one toggle, shown in the sidebar's Steps tab
 - Windows: first workspace on the home folder; C runtime linked in
 - Windows: claude, shells, folders and helpers behave there; Linux unchanged
-
