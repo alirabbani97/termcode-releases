@@ -3,6 +3,10 @@
 Every termcode for Windows version, newest first. Downloads: https://github.com/alirabbani97/termcode-releases/releases
 
 
+## 0.2.1 (2026-11-30)
+
+- Terminal: clicks and the hovered link land under the pointer after a scroll; a clear active-tab mark in the panel
+
 ## 0.2.0 (2026-11-30)
 
 - Tab header: the Chat | Native toggle is never cut off
