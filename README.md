@@ -51,6 +51,8 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 
 ### Sidebar
 - **Usage**: your 5-hour session and weekly limits with reset times (24-hour or AM/PM), and the context window used by each tab. The status bar adds the model, effort and session cost.
+- **Auto-continue after usage limits**: when the limit stops a Claude tab mid-work, termcode sends it a short prompt a minute after the limit resets, and once more five minutes later if nothing started. No model calls while it waits. On by default; turn it off for a workspace, a tab, or everywhere.
+- **Keeps the PC awake** while termcode runs, so a waiting tab isn't stranded by automatic sleep. The screen still turns off and locks, and you can still sleep the PC yourself; if it slept past a reset, termcode asks before continuing. On Windows it can also wake the PC for the reset.
 - **By the way**: ask side questions about a session without adding anything to it.
 - **Pins**, **Notes** and **Assets**: snippets you keep, notes for a tab or a whole workspace, and the images and files you attached or Claude made.
 
