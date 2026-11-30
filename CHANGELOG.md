@@ -3,6 +3,15 @@
 Every termcode for Windows version, newest first. Downloads: https://github.com/alirabbani97/termcode-releases/releases
 
 
+## 0.2.0 (2026-11-30)
+
+- Tab header: the Chat | Native toggle is never cut off
+- Tab strip: tabs shrink to 8 chars before any go to "▾ N", which lists only those; /mcp opens Claude's screen; the panel marks the shown tab
+- Crowded tab strip: readable titles, the wheel steps through tabs, "▾ N" lists them all
+- Auto-continue: fixes from a recheck
+- Auto-continue after usage limits; keep the PC awake (0.2.0)
+- Chat: /rewind and /resume listed in the / menu
+
 ## 0.1.1 (2026-11-28)
 
 - Setup: the "without Node.js" note only when Node.js is missing; versioning rule
