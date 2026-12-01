@@ -41,12 +41,13 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 
 ### Claude's own screen, one click away (Native view)
 - Every Claude tab switches between **Chat | Native**. Native is Claude Code's own terminal interface, with mouse-wheel scrolling and image paste.
+- Claude Code's own setup screens (`/mcp`, `/config`, `/login`, `/permissions`, `/hooks` and more) open in a pop-up from a Chat tab, and `/rc` turns on Remote Control.
 - **ccstatusline** status line built in, with a ready-made layout. Customize it from Settings.
 - Native tabs tell you when Claude **needs you** (a permission or question) or **finished**. A mark appears on the exact tab, with a sound and a Windows notification.
 
 ### Workspaces and terminals
 - **Workspaces**: one per project folder, each with any number of tabs: Claude sessions and real terminal tabs (PowerShell, cmd and others). Sessions keep running when you switch. Right-click a workspace for its menu.
-- **Split panes** (Ctrl+\): a shell beside or below any tab, in the same folder.
+- **Split panes** (`Ctrl+\`): a shell beside or below any tab, in the same folder.
 - **Tabs that stay readable**: an icon shows each tab's state (Claude idle ✳, working ◐, waiting for a limit ↻, or a shell `>`), the model shows on Claude tabs, and when there are more tabs than room, the mouse wheel steps through them and **▾** lists the rest.
 - **New Claude tabs** start in the permission mode you pick in Settings, and idle tabs can **sleep** after a set time to free memory (the next message wakes them).
 - **Colour-coded workspaces**, and badges when a background workspace is waiting on you.
