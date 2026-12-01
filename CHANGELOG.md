@@ -1,9 +1,9 @@
 # Changelog
 
-Every termcode version, newest first. Windows downloads for each are on the
-[releases page](https://github.com/alirabbani97/termcode-releases/releases); the same versions run on
-Linux (Ubuntu). An installed termcode offers each new version through the **Update** button in
-the tab row.
+Every termcode version, newest first. Windows downloads start at 1.0.0, on the
+[releases page](https://github.com/alirabbani97/termcode-releases/releases); the versions before it
+are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
+offers each new version through the **Update** button in the tab row.
 
 ## 1.0.0 (2026-12-01)
 
