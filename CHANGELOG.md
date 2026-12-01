@@ -3,6 +3,10 @@
 Every termcode for Windows version, newest first. Downloads: https://github.com/alirabbani97/termcode-releases/releases
 
 
+## 0.2.3 (2026-12-01)
+
+- Tab icons instead of dots; auto-continue shown on the workspace card; right-click opens a workspace's menu
+
 ## 0.2.2 (2026-12-01)
 
 - GPU: draw on the boot GPU when several drive a screen; /config opens Claude's settings; machines noted
