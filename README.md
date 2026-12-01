@@ -66,15 +66,16 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **Notifications**: sounds when Claude needs you (repeating until you're back) and a chime when a reply finishes in a tab you aren't looking at, plus Windows notifications.
 - **Command palette** (Ctrl+Shift+P), VS Code-style shortcuts, and a built-in guide (press `?`).
 - **Themes**: termcode (high-contrast black and white), Claude Light and Claude Dark. Whole-UI zoom too.
-- A **Markdown viewer and editor**, and clickable file paths.
-- **Automatic updates** from this page, each a numbered version with a [changelog](CHANGELOG.md). After an update, **What's new** shows what changed, and **Show me** points at each change to the window.
+- A **Markdown viewer and editor** that docks beside the chat, widens over the window, or tucks into the status line; and clickable file paths.
+- A **welcome tour** on the first run (Help → Welcome tour any time).
+- **Automatic updates** from this page, each a numbered version with a [changelog](CHANGELOG.md). After an update, a notification offers **What's new**, and **Show me** points at each change to the window.
 - **Safer on a busy PC**: a warning when memory runs low (naming the biggest process), and a Claude Code update that termcode can't read yet falls back to Claude's own screen instead of breaking.
 
 ---
 
 ## Windows and Linux
 
-termcode is one app for Windows and Linux (Ubuntu): the same features and versions on both, from one codebase, in daily use on Windows 10 and Ubuntu 24.04. This page offers the Windows builds. macOS is planned.
+termcode is one app for Windows and Linux (Ubuntu): the same features and versions on both, from one codebase. This page offers the Windows builds. macOS is planned.
 
 ---
 
