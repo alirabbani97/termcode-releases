@@ -3,6 +3,10 @@
 Every termcode for Windows version, newest first. Downloads: https://github.com/alirabbani97/termcode-releases/releases
 
 
+## 0.2.2 (2026-12-01)
+
+- GPU: draw on the boot GPU when several drive a screen; /config opens Claude's settings; machines noted
+
 ## 0.2.1 (2026-11-30)
 
 - Terminal: clicks and the hovered link land under the pointer after a scroll; a clear active-tab mark in the panel
