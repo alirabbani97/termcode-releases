@@ -1,54 +1,124 @@
 # Changelog
 
-Every termcode for Windows version, newest first. Downloads: https://github.com/alirabbani97/termcode-releases/releases
-
+Every termcode version, newest first. Windows downloads for each are on the
+[releases page](https://github.com/alirabbani97/termcode-releases/releases); the same versions run on
+Linux (Ubuntu). An installed termcode offers each new version through the **Update** button in
+the tab row.
 
 ## 0.3.0 (2026-12-01)
 
-- Settings: a workspace's menu also opens with a right-click
-- Split panes, Go to line, image annotator, idle-tab sleep, update guard, memory warning; UI pass
+### New
+- **Split panes** (Ctrl+\\): a shell beside or below any tab, in the same folder. "Below" moves it
+  under the tab, × closes it.
+- **Go to line** (Ctrl+G) in the Chat view: jumps to a line of the conversation and flashes it.
+- **Image annotator**: open an image from Assets and mark it up with rectangles, ellipses, arrows,
+  freehand lines and numbered notes. termcode sends Claude the annotated copy, the original and
+  the list of notes.
+- **Default permission mode for new Claude tabs** (Settings → New Claude tabs). A tab keeps the
+  mode it was last in; Shift+Tab cycles it.
+- **Idle tabs sleep** after a set time (Settings → New Claude tabs, 15 minutes by default):
+  termcode stops an idle Chat tab's Claude to free memory, and your next message wakes it with
+  the whole conversation.
+- **Claude Code update guard**: if Claude Code updates to a version termcode can't read yet, its
+  tabs open in Claude's own screen (the Native view) until "Check Claude Code again" passes.
+- **Low-memory warning**: when the PC runs short of memory termcode says so and names the biggest
+  process, and starting or resuming a tab refuses with a message instead of crashing.
+- The **model** each Claude tab runs shows on its tab.
+- A draggable **scrollbar** in the chat, and an orange line while Claude is working.
+
+### Improved
+- A cleaner look: more contrast in Claude Light, deeper panels and brighter text in Claude Dark.
+- Resource figures (CPU, RAM, GPU, VRAM) as small meters with steady, fixed-width numbers.
+- The workspace panel: no "user@host" line; the vertical "WORKSPACES" strip only shows when the
+  panel is hidden (‹ in its header hides it); headings in sentence case.
 
 ## 0.2.3 (2026-12-01)
 
-- Tab icons instead of dots; auto-continue shown on the workspace card; right-click opens a workspace's menu
+### New
+- **Tab icons**: every tab shows its state before its name, in the tab strip and the workspace
+  panel: `>` a shell, ✳ Claude idle, ◐ Claude working, ✳ in amber when Claude needs you, ↻ while
+  a tab waits for a usage limit to reset; dimmed when stopped. Claude's own mark is no longer
+  repeated in the title.
+- **Auto-continue on the workspace card**: "↻ Auto-continue on", or how many tabs are waiting and
+  when they continue ("↻ 1 tab waiting · continues 18:39").
+- **Right-click a workspace** to open its menu (as ⋯ does). Its "Auto-continue here" item turns
+  auto-continue on or off for that workspace.
 
 ## 0.2.2 (2026-12-01)
 
-- GPU: draw on the boot GPU when several drive a screen; /config opens Claude's settings; machines noted
+### New
+- `/config` (and `/settings`) in a Chat tab opens Claude Code's own settings screen in a pop-up,
+  where Claude's default permission mode is set.
+
+### Fixed
+- Linux laptops with two graphics chips and a monitor on each: termcode now draws with the one
+  the desktop uses. Drawing on the other one copied every frame between them and could freeze
+  the mouse pointer for seconds. (Windows chooses the graphics chip itself; no change there.)
 
 ## 0.2.1 (2026-11-30)
 
-- Terminal: clicks and the hovered link land under the pointer after a scroll; a clear active-tab mark in the panel
+### Fixed
+- Clicks and selections in the Native view (Claude's own screen) could land up to three lines
+  away from the pointer after scrolling with a touchpad.
+- After scrolling, the underline of the hovered link stayed on the line the pointer was over
+  before; the chat's Copy / Pin bar had the same lag.
+
+### Improved
+- The tab you're viewing is clearly marked in the workspace panel (an accent wash and bar, bold
+  name). Before, it was hard to see in Claude Dark.
 
 ## 0.2.0 (2026-11-30)
 
-- Tab header: the Chat | Native toggle is never cut off
-- Tab strip: tabs shrink to 8 chars before any go to "▾ N", which lists only those; /mcp opens Claude's screen; the panel marks the shown tab
-- Crowded tab strip: readable titles, the wheel steps through tabs, "▾ N" lists them all
-- Auto-continue: fixes from a recheck
-- Auto-continue after usage limits; keep the PC awake (0.2.0)
-- Chat: /rewind and /resume listed in the / menu
+### New
+- **Auto-continue after usage limits**: when Claude's usage limit stops a tab mid-work, termcode
+  sends it a short prompt a minute after the limit resets, and once more five minutes later if
+  no turn started. Nothing runs and no model calls are made while it waits. A line above the
+  input says when it will continue, with **Continue now** and **Don't continue**. On by default;
+  turn it off everywhere (Settings → Usage limits, the usage panel, the command palette), for a
+  workspace (its menu), or for one tab. The prompt it sends is editable.
+- **Keep the PC awake** while termcode runs (on by default), so a waiting tab isn't stranded by
+  automatic sleep. The screen still turns off and locks, and you can still put the PC to sleep
+  yourself. If it slept past a reset, termcode asks before continuing those tabs (they continue
+  after a minute unless you say not to). On Windows termcode also sets a wake timer for the
+  reset, when the power plan allows wake timers.
+- **Crowded tab strip**: tabs shrink to fit and stay readable; tabs that don't fit go into
+  **▾ N**, which lists them, and the mouse wheel over the tabs steps through them all. It follows
+  the window's size.
+- `/mcp` in a Chat tab opens Claude Code's full MCP screen in a pop-up (`/mcp reconnect all` and
+  other `/mcp` commands with arguments still run in the tab).
+- `/rewind` and `/resume` are listed in the `/` menu.
+
+### Fixed
+- The Chat | Native switch in a tab's header was cut off with a long tab name in a narrow window.
 
 ## 0.1.1 (2026-11-28)
 
-- Setup: the "without Node.js" note only when Node.js is missing; versioning rule
+### Fixed
+- Setup: the note about running without Node.js only shows when Node.js is missing.
 
 ## 0.1.0 (2026-11-28)
 
-First versioned release. Recent changes:
+The first numbered version. What termcode does:
 
-- Versions and changelogs for the Windows releases; setup script compiles
-- Windows setup wizard; PowerShell commands; Open in Explorer; Apache 2.0
-- Chat view: what runs in the background; a turn's steps newest first
-- Native tabs say when they need you; Claude tabs for new workspaces; numpad digits
-- Resource viewer: what each workspace, tab and process uses
-- Native tabs: ccstatusline with termcode's layout by default; edit it in Settings
-- Native view: status bar and usage panel through Claude's status line
-- Windows sounds and notifications; workspace colours tint their rows
-- Windows: updates, ConPTY, image paste, Browse…, icon; wheel, tables, AM/PM
-- Menus: placed against the window at the current zoom
-- Tests: resumed turns fold their steps; a call runs on under a later message
-- Sidebar: the Steps tab shows only while it is in use
-- Chat: each turn's steps behind one toggle, shown in the sidebar's Steps tab
-- Windows: first workspace on the home folder; C runtime linked in
-- Windows: claude, shells, folders and helpers behave there; Linux unchanged
+- **Claude Code as a chat** (the Chat view): Claude's replies with Markdown, tables, highlighted
+  code and diffs; each turn's tool calls folded into one line ("14 steps · 6 commands, 4 reads,
+  2 edits") and listed newest first in the sidebar's Steps tab; permission, question and plan
+  cards that show the full command and ignore keys for a moment after they appear; model, effort
+  and permission-mode pickers (Shift+Tab cycles the mode); a `/` and `@` input with Tab
+  completion, prompt history and pasted images; rewind (the conversation, the code, or both);
+  resume any past session; find (Ctrl+F); copy and pin on any message; commands and agents
+  running in the background, with Show and Stop.
+- **Claude's own screen one click away** (the Native view), with its status line (ccstatusline,
+  built in) and a mark, sound and notification when Claude needs you or finishes. Claude Code
+  commands that only work in its screen (`/login`, `/permissions`, `/hooks`, …) open in a
+  pop-up; `/rc` turns on Remote Control.
+- **Workspaces**, one per project folder, each with Claude and terminal tabs that keep running
+  when you switch; colours, search, reordering, unread marks and "waiting" badges; what each
+  workspace, tab and process uses (CPU, RAM, GPU, VRAM), with End process.
+- **Sidebar**: usage limits with reset times and each tab's context, By the way (side questions
+  that don't enter the conversation), Pins, Notes and Assets.
+- Sounds and desktop notifications, the command palette (Ctrl+Shift+P), a built-in guide (`?`),
+  themes (termcode, Claude Light, Claude Dark), whole-window zoom, a Markdown viewer and editor,
+  and clickable file paths.
+- **On Windows**: a setup wizard that can install Claude Code and Node.js, PowerShell and cmd
+  tabs, Explorer for folders, image paste, and updates from inside the app.
