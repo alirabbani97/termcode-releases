@@ -5,6 +5,26 @@ Every termcode version, newest first. Windows downloads for each are on the
 Linux (Ubuntu). An installed termcode offers each new version through the **Update** button in
 the tab row.
 
+## 1.0.0 (2026-12-01)
+
+The first stable version, published fresh: termcode is ready for everyday work on Windows and
+Linux. From here, a version's first number changes only when an update needs something from
+you (a reinstall, or settings that can't come along); new features raise the second.
+
+### New
+- **Welcome tour** on a first run: the workspaces, the tabs, Chat or Native, the sidebar, usage
+  and where you type, then a card with everything else termcode does. It comes back at the next
+  start until you tick "Don't show this again"; Help → Welcome tour (or the command palette)
+  runs it any time.
+- **Markdown viewer, wider**: the expand button in its header widens it over the window (Esc,
+  a click outside it or × docks it again), and minimize keeps it as a chip in the status line
+  that brings it back.
+
+### Improved
+- After an update, a notification at the bottom right offers **What's new**, instead of the
+  pop-up opening by itself.
+- Release pages and update checks no longer carry the development history.
+
 ## 0.4.0 (2026-12-01)
 
 ### New
