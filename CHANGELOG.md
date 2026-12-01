@@ -5,6 +5,35 @@ Every termcode version, newest first. Windows downloads for each are on the
 Linux (Ubuntu). An installed termcode offers each new version through the **Update** button in
 the tab row.
 
+## 0.4.0 (2026-12-01)
+
+### New
+- **Assets, rebuilt**: Images, Docs and Links each get their own list. Images show as
+  thumbnails that wrap to the panel's width, as a list, or with details (size, pixels, when,
+  where from); Docs and Links as a list or with details. <!-- show: assets -->
+- **Links in Assets**: pages Claude fetched and links in your messages and Claude's replies
+  are collected per tab and workspace. Paste a link (Ctrl+V) on the Links list to add one.
+- **Select several assets** (the box at the top left): tick them, then drag them into the chat
+  together, Add to chat, or Remove.
+- **Drop files on the Assets panel** to add them there (it shows where to drop); a drop on the
+  chat still attaches the file to your message.
+- **Side quest** (was "By the way"): a Model menu that starts on Haiku at high effort, lists
+  the models before you've asked anything, and sets the effort too. <!-- show: side-quest -->
+- **What's new**: after an update termcode shows what changed, with Show me for each change
+  to the window. It's also in the command palette and the View menu.
+
+### Improved
+- Assets: × (in a red box) at an item's top right and Save at its bottom right; removing
+  asks right on the item instead of at the top of the panel.
+- Pins, Notes and Assets: one search box with the This tab · This workspace · All switch as
+  icons inside it; its placeholder says which is on.
+- The workspace panel marks the shown tab with a band across the whole card, easy to read
+  in every theme (no bar at its left). <!-- show: workspace-panel -->
+- Tabs: names cut at the end, so a renamed tab or a first prompt keeps its first words, and a
+  shell shows its parent and folder; a line between tabs; "working" no longer written out
+  (the icon shows it). <!-- show: tab-strip -->
+- Side quest: a shorter intro, and its question box stands out in every theme.
+
 ## 0.3.0 (2026-12-01)
 
 ### New
