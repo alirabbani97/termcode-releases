@@ -48,7 +48,7 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 ### Workspaces and terminals
 - **Workspaces**: one per project folder, each with any number of tabs: Claude sessions and real terminal tabs (PowerShell, cmd and others). Sessions keep running when you switch. Right-click a workspace for its menu.
 - **Split panes** (`Ctrl+\`): a shell beside or below any tab, in the same folder.
-- **Tabs that stay readable**: an icon shows each tab's state (Claude idle ✳, working ◐, waiting for a limit ↻, or a shell `>`), the model shows on Claude tabs, and when there are more tabs than room, the mouse wheel steps through them and **▾** lists the rest.
+- **Tabs that stay readable**: an icon shows each tab's state (Claude idle ✳, working ◐, waiting for a limit ↻, or a shell `>`), names keep their first words (a shell shows its parent and folder), a line separates the tabs, the model shows on Claude tabs, and when there are more tabs than room, the mouse wheel steps through them and **▾** lists the rest.
 - **New Claude tabs** start in the permission mode you pick in Settings, and idle tabs can **sleep** after a set time to free memory (the next message wakes them).
 - **Colour-coded workspaces**, and badges when a background workspace is waiting on you.
 - **Resource monitor**: CPU, RAM, GPU and VRAM per workspace. A Resources view shows every process each tab started, with *End process*.
@@ -58,15 +58,16 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **Usage**: your 5-hour session and weekly limits with reset times (24-hour or AM/PM), and the context window used by each tab. The status bar adds the model, effort and session cost.
 - **Auto-continue after usage limits**: when the limit stops a Claude tab mid-work, termcode sends it a short prompt a minute after the limit resets, and once more five minutes later if nothing started. No model calls while it waits. On by default; turn it off for a workspace, a tab, or everywhere.
 - **Keeps the PC awake** while termcode runs, so a waiting tab isn't stranded by automatic sleep. The screen still turns off and locks, and you can still sleep the PC yourself; if it slept past a reset, termcode asks before continuing. On Windows it can also wake the PC for the reset.
-- **By the way**: ask side questions about a session without adding anything to it.
-- **Pins**, **Notes** and **Assets**: snippets you keep, notes for a tab or a whole workspace, and the images and files you attached or Claude made.
+- **Side quest**: ask side questions about a session without adding anything to it, on Haiku at high effort to start with (any model and effort from its menu).
+- **Assets**: the images, documents and links a chat used or made, in three lists (Images, Docs, Links), for this tab, this workspace or all. Images as thumbnails, a list or details (size, pixels, when, where from). Drop files on the panel or paste to add them; select several to drag into the chat together; save one to the project.
+- **Pins** and **Notes**: snippets you keep, and notes for a tab or a whole workspace. One search box with the tab · workspace · all switch inside it.
 
 ### Everything else
 - **Notifications**: sounds when Claude needs you (repeating until you're back) and a chime when a reply finishes in a tab you aren't looking at, plus Windows notifications.
 - **Command palette** (Ctrl+Shift+P), VS Code-style shortcuts, and a built-in guide (press `?`).
 - **Themes**: termcode (high-contrast black and white), Claude Light and Claude Dark. Whole-UI zoom too.
 - A **Markdown viewer and editor**, and clickable file paths.
-- **Automatic updates** from this page, each a numbered version with a [changelog](CHANGELOG.md).
+- **Automatic updates** from this page, each a numbered version with a [changelog](CHANGELOG.md). After an update, **What's new** shows what changed, and **Show me** points at each change to the window.
 - **Safer on a busy PC**: a warning when memory runs low (naming the biggest process), and a Claude Code update that termcode can't read yet falls back to Claude's own screen instead of breaking.
 
 ---
