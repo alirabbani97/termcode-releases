@@ -3,6 +3,11 @@
 Every termcode for Windows version, newest first. Downloads: https://github.com/alirabbani97/termcode-releases/releases
 
 
+## 0.3.0 (2026-12-01)
+
+- Settings: a workspace's menu also opens with a right-click
+- Split panes, Go to line, image annotator, idle-tab sleep, update guard, memory warning; UI pass
+
 ## 0.2.3 (2026-12-01)
 
 - Tab icons instead of dots; auto-continue shown on the workspace card; right-click opens a workspace's menu
