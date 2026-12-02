@@ -5,6 +5,54 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.1.0 (2026-12-03)
+
+### New
+- **Memory guard**: termcode keeps an eye on its own memory, each tab's processes and the PC's
+  free memory. When something passes its limit, or grows by 2 GB within half a minute, a
+  notice says who and how much, saves a memory report, and offers to restart termcode, put a
+  Chat tab to sleep or stop a shell (it asks first). The limits and an off switch are in
+  Settings → Memory guard.
+- **"termcode closed unexpectedly"**: after a crash or a forced restart, the next start says
+  when it happened, what was using the most memory and what was still running, before any tab
+  starts. Pick **Start clean** (tabs wait until you start them), **Safe mode** (tabs start one
+  at a time, and for 5 minutes a tab that runs away is put to sleep or stopped on its own) or
+  **Continue normally**.
+- **Workspace profiles**: Standard, Heavy (local AI models, image and video generation),
+  Research and Tasking each set a workspace's memory limits, idle sleep, auto-continue,
+  keeping the PC awake, alert sounds and shell scrollback in one go. Pick one in a workspace's
+  menu (Profile…) or when you create it; Settings → Workspace profiles lists what each sets.
+  <!-- show: workspace-panel -->
+- **Workspace header**: a slim bar above the tabs shows the workspace you're in, its profile
+  (click to change it), how many of its tabs are running (hover to see which), its
+  auto-continue switch and a sound button. Every workspace can follow Settings' sounds or be
+  muted on its own; a Tasking workspace can also keep its sounds on while Settings are muted.
+  View ▾ → Workspace header hides it. <!-- show: workspace-header -->
+- **Resources, rebuilt**: one table whose columns line up (Name, PID, CPU, RAM, GPU, VRAM and
+  a 2-minute memory trend) in a larger pop-up. Click a column to sort, fold workspaces and
+  tabs, right-click the header to hide columns, pin rows to the top (the pin shows on hover),
+  or switch to one flat list of every process. The strip on top shows the whole PC: RAM, CPU
+  and each core, GPU, VRAM and temperatures, wherever they can be read.
+- **Claude Code updates**: termcode shows when a newer Claude Code is out, marks tabs still on
+  the old one with a green ↑, and can update Claude Code and restart those tabs on the new
+  version (it asks first when any are busy). Updates are by hand unless you turn on automatic
+  restarts in Settings.
+
+### Improved
+- **Chat**: Claude's messages between its steps now show in the chat. Each run of steps
+  between two messages folds into its own ▸ line, which opens just those steps in the Steps
+  tab and follows Claude to its next run.
+- The tab row's command search is a slim **Commands** button (Ctrl+Shift+P still opens it).
+- Workspace panel: tab names start at the left edge; the unread or needs-you dot appears in
+  front of a name only when there is one.
+- The model picker closes with ×, Esc or a click outside it.
+- Restart termcode lists which tabs are busy, and why.
+
+### Fixed
+- A Chat tab no longer stays "working" after a subagent or a background agent, so busy
+  warnings name only the tabs that really are.
+- The Resources view no longer lists another program under a tab whose Claude had stopped.
+
 ## 1.0.0 (2026-12-01)
 
 The first stable version, published fresh: termcode is ready for everyday work on Windows and
