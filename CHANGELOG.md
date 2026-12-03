@@ -5,6 +5,33 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.8.0 (2026-12-04)
+
+### New
+- **The viewer opens any text file**, not just Markdown. <!-- show: assets -->
+  1. Click a file's path in the chat, in Docs or in the viewer itself.
+  2. `.md` is rendered as before.
+  3. `.txt`, logs, JSON, TOML, YAML, CSV, code, README, LICENSE, Makefile… show as they are, with line numbers.
+  4. Select and copy work as in the chat; Edit and Save too.
+  5. A binary file isn't shown: a notice says so.
+  6. A file over 4 MB shows its first 1 MB, read-only.
+- **Docs lists the project's own docs**: <!-- show: assets -->
+  - <!-- icon: page --> Markdown and text at the project's root and in `docs/`, under "In the project".
+  - Files git ignores are left out.
+  - New files show up by themselves (a `git pull`, another program): when Docs opens, when you come back to the window, and every 10 seconds while it shows.
+  - Click one to open it in the viewer.
+
+### Fixed
+- **Claude comes back by itself after a restart**:
+  - Switching a Claude tab between Chat and Native resumes it in the other view, both ways.
+  - So does the ↑ restart on a new Claude Code, for one tab or all.
+  - Before, the tab could stop and wait for Enter or Resume.
+- **Clicking a pin goes to it**:
+  - <!-- icon: pin --> A pinned message: the chat scrolls to it and it flashes, as before.
+  - A pinned selection, in a chat or a terminal: Find opens on its text and shows it. Esc closes Find.
+  - In another tab or workspace: that tab shows first.
+  - In the Native view, or a message no longer loaded: its text is found on screen instead.
+
 ## 1.7.0 (2026-12-04)
 
 ### New
