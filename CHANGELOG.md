@@ -5,6 +5,14 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.4.1 (2026-12-03)
+
+### Improved
+- **Workspace footer**: what a workspace's tabs use now sits at the bottom of its card, as a
+  small icon and a number each for CPU, RAM, GPU and VRAM (hover for the words). A click on it
+  no longer opens Resources by accident: the small ⤢ at its end does.
+  <!-- show: workspace-panel -->
+
 ## 1.4.0 (2026-12-03)
 
 ### New
