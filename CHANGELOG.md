@@ -5,6 +5,13 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.4.2 (2026-12-03)
+
+### Fixed
+- A right-click menu no longer lets the rows under it show their tooltips over it. The same
+  goes for Settings and every dialog: what's underneath doesn't react to the pointer while
+  they're open.
+
 ## 1.4.1 (2026-12-03)
 
 ### Improved
