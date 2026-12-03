@@ -5,6 +5,20 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.4.0 (2026-12-03)
+
+### New
+- **Quitting asks first when tabs are busy**: closing the window (or Quit termcode in the
+  command palette) lists the busy tabs and why, the tabs waiting for a usage limit (they won't
+  continue while termcode is closed) and the tabs that are idle. Pick **Quit now**, **Quit when
+  Claude finishes** or **Cancel**. With nothing busy, termcode quits straight away, and every
+  tab resumes next time.
+
+### Improved
+- **Settings, reorganized**: a sidebar of sections (General, Claude tabs, Sounds & alerts,
+  Usage limits, Memory guard, Workspace profiles, Aliases, Status line, About), and every
+  setting explained in a few short points instead of paragraphs.
+
 ## 1.3.0 (2026-12-03)
 
 ### New
