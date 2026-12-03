@@ -52,6 +52,7 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **New Claude tabs** start in the permission mode you pick in Settings, and idle tabs can **sleep** after a set time to free memory (the next message wakes them).
 - **Quitting asks first** when tabs are busy, listing what is running and what is idle; every tab resumes next time.
 - **Colour-coded workspaces**, and badges when a background workspace is waiting on you.
+- **Workspace profiles**, each with its own coloured icon: Standard, Heavy (local LLMs, image and video work), Research and Tasking (long unattended jobs). A profile sets how a workspace sleeps, alerts, auto-continues and keeps the PC awake. Pick one from its icon, its header, its menu, or Settings → Workspace profiles.
 - **Resource monitor**: CPU, RAM, GPU and VRAM per workspace, in a compact footer on its card. A Resources view shows every process each tab started, with *End process*.
 - Folder, repo and git branch in each tab's header.
 
