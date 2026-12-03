@@ -5,6 +5,22 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.6.0 (2026-12-03)
+
+### New
+- **Change profiles in Settings**: Settings → Workspace profiles lists every workspace with the
+  four profiles beside it. <!-- show: workspace-header -->
+  1. Click one to switch that workspace at once.
+  2. A notice says what it now sets, as points.
+
+### Improved
+- **Profile icons everywhere** a profile shows: <!-- show: workspace-header -->
+  - <!-- icon: checklist --> the profile dialog and the New workspace form;
+  - <!-- icon: dumbbell --> the right-click menu's Profile… row;
+  - <!-- icon: book --> Settings' list of the four;
+  - <!-- icon: bolt --> the notice after a change.
+- **Commands** has "Change this workspace's profile…" and "Workspace profiles…".
+
 ## 1.5.0 (2026-12-03)
 
 ### Improved
