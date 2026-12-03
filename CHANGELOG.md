@@ -5,15 +5,6 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
-## 1.4.3 (2026-12-03)
-
-### Improved
-- **Profile icons**: each workspace in the panel shows its profile as a coloured icon before its
-  name: a checklist for Standard, a dumbbell for Heavy, a book for Research, a lightning bolt
-  for Tasking (hover for the name). The workspace header's profile tag has the same icon.
-  <!-- show: workspace-panel -->
-- A workspace's **+** and **⋯** are now outlined buttons, easier to see and hit.
-
 ## 1.4.2 (2026-12-03)
 
 ### Fixed
