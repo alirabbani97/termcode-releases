@@ -21,7 +21,7 @@
 
 No admin rights are needed: termcode installs for your user only. Prefer no installer? Use **[termcode-windows-x64.zip](https://github.com/alirabbani97/termcode-releases/releases/latest/download/termcode-windows-x64.zip)**, the portable copy: unzip it anywhere you can write to and run `termcode.exe`.
 
-**Updates are automatic.** Every release has a version number (see the [changelog](CHANGELOG.md) for what each one brought). When a new version is out, an **Update** button appears in the tab row. Click it, then **Restart now**. Settings → About termcode shows the version you have.
+**Updates are automatic.** Every release has a version number (see the [changelog](CHANGELOG.md) for what each one brought). When a new version is out, an **Update** button appears in the tab row. Click it, then **Restart now**. Settings → About shows the version you have.
 
 ---
 
@@ -50,6 +50,7 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **Split panes** (`Ctrl+\`): a shell beside or below any tab, in the same folder.
 - **Tabs that stay readable**: an icon shows each tab's state (Claude idle ✳, working ◐, waiting for a limit ↻, or a shell `>`), names keep their first words (a shell shows its parent and folder), a line separates the tabs, the model shows on Claude tabs, and when there are more tabs than room, the mouse wheel steps through them and **▾** lists the rest.
 - **New Claude tabs** start in the permission mode you pick in Settings, and idle tabs can **sleep** after a set time to free memory (the next message wakes them).
+- **Quitting asks first** when tabs are busy, listing what is running and what is idle; every tab resumes next time.
 - **Colour-coded workspaces**, and badges when a background workspace is waiting on you.
 - **Resource monitor**: CPU, RAM, GPU and VRAM per workspace. A Resources view shows every process each tab started, with *End process*.
 - Folder, repo and git branch in each tab's header.
