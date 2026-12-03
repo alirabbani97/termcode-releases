@@ -5,6 +5,32 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.2.0 (2026-12-03)
+
+### New
+- **Drag tabs to reorder them**: press a tab in the tab row and move it; a line shows where it
+  lands. Rows in the workspace panel drag the same way, and you can drag between the two.
+  <!-- show: tab-strip -->
+- **Add tabs from the workspace panel**: a **+** beside a workspace's ⋯ opens the new Claude tab
+  or shell menu for that workspace. Double-click a workspace's name to rename it.
+  <!-- show: workspace-panel -->
+- **Image editor**: **Save editable…** keeps the image and its marks in one file you can drop
+  back on termcode to keep editing; **Save PNG…** saves the image with the marks drawn in.
+
+### Improved
+- **Workspace menu, redesigned**: colours on the first row with ↑ ↓ to move the workspace,
+  auto-continue as a real on/off switch, and Rename… just above Close workspace.
+- **Profile dialog**: Profile… (or the profile tag in the workspace header) shows the four
+  profiles side by side with a short description of each; nothing changes until Apply.
+- Profile descriptions are now one line on who each is for, plus short bullets, everywhere
+  they appear.
+- The usage panel's auto-continue line shows this workspace's state and where it comes from,
+  and a click turns it on or off for this workspace.
+
+### Fixed
+- **Send to Claude** in the image editor works in a Claude tab in the Native view too, and
+  without any marks (it sends just the image).
+
 ## 1.1.0 (2026-12-03)
 
 ### New
