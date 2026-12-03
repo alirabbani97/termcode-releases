@@ -5,14 +5,29 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.5.0 (2026-12-03)
+
+### Improved
+- **Workspace footer**: <!-- show: workspace-panel -->
+  1. How many tabs run is on its left now, no longer under the name.
+  2. What they use is on its right, sized to the panel: every figure when they fit, else the CPU.
+  3. Double-click it to open Resources (the ⤢ button is gone).
+- **Profiles**:
+  - Click a workspace's profile icon to change its profile.
+  - More room round the profile tag in the workspace header.
+- **What's new** lists changes as numbered or bulleted points, with the app's own icons.
+
 ## 1.4.3 (2026-12-03)
 
 ### Improved
-- **Profile icons**: each workspace in the panel shows its profile as a coloured icon before its
-  name: a checklist for Standard, a dumbbell for Heavy, a book for Research, a lightning bolt
-  for Tasking (hover for the name). The workspace header's profile tag has the same icon.
+- **Profile icons**, in colour before each workspace's name (hover for the name):
   <!-- show: workspace-panel -->
-- A workspace's **+** and **⋯** are now outlined buttons, easier to see and hit.
+  - <!-- icon: checklist --> Standard
+  - <!-- icon: dumbbell --> Heavy
+  - <!-- icon: book --> Research
+  - <!-- icon: bolt --> Tasking
+- The workspace header's profile tag has the same icon.
+- A workspace's **+** and **⋯** are outlined buttons, easier to see and hit.
 
 ## 1.4.2 (2026-12-03)
 
@@ -24,10 +39,13 @@ offers each new version through the **Update** button in the tab row.
 ## 1.4.1 (2026-12-03)
 
 ### Improved
-- **Workspace footer**: what a workspace's tabs use now sits at the bottom of its card, as a
-  small icon and a number each for CPU, RAM, GPU and VRAM (hover for the words). A click on it
-  no longer opens Resources by accident: the small ⤢ at its end does.
-  <!-- show: workspace-panel -->
+- **Workspace footer**: what a workspace's tabs use, at the bottom of its card, as an icon and a
+  number each (hover for the words): <!-- show: workspace-panel -->
+  - <!-- icon: cpu --> CPU
+  - <!-- icon: ram --> RAM
+  - <!-- icon: gpu --> GPU
+  - <!-- icon: vram --> VRAM
+- A stray click on it no longer opens Resources.
 
 ## 1.4.0 (2026-12-03)
 
