@@ -29,7 +29,7 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 
 ### Claude Code as a chat (Chat view)
 - **A readable conversation.** Claude's replies with Markdown, tables, syntax-highlighted code and diffs, in a centred column.
-- **Steps, not noise.** The tool calls of each turn (commands, reads, edits, searches) fold into one line, such as *"14 steps · 6 commands, 4 reads, 2 edits"*. The **Steps** sidebar lists them newest first.
+- **Steps, not noise.** The tool calls of each turn (commands, reads, edits, searches) fold into one line, such as *"14 steps · 6 commands, 4 reads, 2 edits"*. The **Steps** sidebar lists them newest first, with what each took; each folded line shows its time, and Claude's reply shows how long the turn worked (work left running in the background is listed on its own).
 - **Permission cards.** When Claude asks to run a command, edit a file, ask a question or approve a plan, you answer on a card. The full command is always shown, and keys are ignored for a moment after a card appears so nothing is approved by accident.
 - **Background tasks at a glance.** Commands and agents Claude runs in the background show above the input, with how long they've run, plus **Show** and **Stop**.
 - **Model, effort and permission mode** pickers. Shift+Tab cycles the mode, as in Claude Code.
