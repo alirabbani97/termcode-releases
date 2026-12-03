@@ -5,6 +5,24 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.7.0 (2026-12-04)
+
+### New
+- **Voice input in the Chat view**: talk, and your words go into the input. <!-- show: chat-mic -->
+  1. <!-- icon: mic --> Click the mic under the input, talk, click it again to stop.
+  2. Or hold Space in the input while you talk, and let go. A tap still types a space.
+  3. The words go in at the cursor. You edit them and send; nothing is sent for you.
+  4. Esc while it listens drops them, and the input goes back as it was.
+- **How it works**: Claude Code's own dictation, in one hidden Claude for all tabs.
+  - It needs a Claude.ai login (the one your Claude tabs use).
+  - It uses about 150–300 MB while it runs; it's never sent a message.
+  - The language follows Claude's own language setting.
+  - When something's missing (a login, a microphone, SoX), a notice says what to do.
+- **Settings → Voice**:
+  - Turn voice input on or off.
+  - Start its engine in the background after termcode opens, or when you first use the mic.
+- **Commands** has "Start voice input" / "Stop voice input" and "Voice…".
+
 ## 1.6.0 (2026-12-03)
 
 ### New
