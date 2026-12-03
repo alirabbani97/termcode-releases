@@ -41,7 +41,7 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **Annotate images** from Assets: rectangles, ellipses, arrows, freehand and numbered notes, sent to Claude with the original and the list of notes.
 
 ### Claude's own screen, one click away (Native view)
-- Every Claude tab switches between **Chat | Native**. Native is Claude Code's own terminal interface, with mouse-wheel scrolling and image paste.
+- Every Claude tab switches between **Chat | Native**, and Claude resumes in the other view by itself. Native is Claude Code's own terminal interface, with mouse-wheel scrolling and image paste.
 - Claude Code's own setup screens (`/mcp`, `/config`, `/login`, `/permissions`, `/hooks` and more) open in a pop-up from a Chat tab, and `/rc` turns on Remote Control.
 - **ccstatusline** status line built in, with a ready-made layout. Customize it from Settings.
 - Native tabs tell you when Claude **needs you** (a permission or question) or **finished**. A mark appears on the exact tab, with a sound and a Windows notification.
@@ -62,14 +62,14 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **Auto-continue after usage limits**: when the limit stops a Claude tab mid-work, termcode sends it a short prompt a minute after the limit resets, and once more five minutes later if nothing started. No model calls while it waits. On by default; turn it off for a workspace, a tab, or everywhere.
 - **Keeps the PC awake** while termcode runs, so a waiting tab isn't stranded by automatic sleep. The screen still turns off and locks, and you can still sleep the PC yourself; if it slept past a reset, termcode asks before continuing. On Windows it can also wake the PC for the reset.
 - **Side quest**: ask side questions about a session without adding anything to it, on Haiku at high effort to start with (any model and effort from its menu).
-- **Assets**: the images, documents and links a chat used or made, in three lists (Images, Docs, Links), for this tab, this workspace or all. Images as thumbnails, a list or details (size, pixels, when, where from). Drop files on the panel or paste to add them; select several to drag into the chat together; save one to the project.
-- **Pins** and **Notes**: snippets you keep, and notes for a tab or a whole workspace. One search box with the tab · workspace · all switch inside it.
+- **Assets**: the images, documents and links a chat used or made, in three lists (Images, Docs, Links), for this tab, this workspace or all. Docs also lists the project's own docs (Markdown and text at its root and in `docs/`, minus what git ignores), and picks up new ones, from a `git pull` say, on its own. Images as thumbnails, a list or details (size, pixels, when, where from). Drop files on the panel or paste to add them; select several to drag into the chat together; save one to the project.
+- **Pins** and **Notes**: snippets you keep, and notes for a tab or a whole workspace. Click a pin to go to it: its message, or its text found in the chat or terminal. One search box with the tab · workspace · all switch inside it.
 
 ### Everything else
 - **Notifications**: sounds when Claude needs you (repeating until you're back) and a chime when a reply finishes in a tab you aren't looking at, plus Windows notifications.
 - **Command palette** (Ctrl+Shift+P), VS Code-style shortcuts, and a built-in guide (press `?`).
 - **Themes**: termcode (high-contrast black and white), Claude Light and Claude Dark. Whole-UI zoom too.
-- A **Markdown viewer and editor** that docks beside the chat, widens over the window, or tucks into the status line; and clickable file paths.
+- A **viewer and editor** for text files that docks beside the chat, widens over the window, or tucks into the status line: Markdown rendered; `.txt`, logs, config and code as they are, with line numbers; binary files refused, very large ones shown in part. File paths in the chat are clickable.
 - A **welcome tour** on the first run (Help → Welcome tour any time).
 - **Automatic updates** from this page, each a numbered version with a [changelog](CHANGELOG.md). After an update, a notification offers **What's new**, and **Show me** points at each change to the window.
 - **Safer on a busy PC**: a warning when memory runs low (naming the biggest process), and a Claude Code update that termcode can't read yet falls back to Claude's own screen instead of breaking.
