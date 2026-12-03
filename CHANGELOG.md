@@ -5,6 +5,16 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.3.0 (2026-12-03)
+
+### New
+- **How long Claude worked**: each folded run of steps in the chat ends with its time
+  ("6 steps · 6 others · 2m 6s"), and the Steps tab shows what each step took. Under Claude's
+  reply at the end of a turn, "✻ Worked for 4m 12s" counts from your message to that reply.
+  Commands and agents Claude left running in the background aren't counted in it: each gets its
+  own line below ("Background: npm test · ran 6m 3s", or "still running" until it ends). Older
+  conversations you resume show the times their transcript records.
+
 ## 1.2.0 (2026-12-03)
 
 ### New
