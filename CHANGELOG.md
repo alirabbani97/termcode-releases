@@ -5,6 +5,14 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.9.1 (2026-12-04)
+
+### Fixed
+- **Ending Claude no longer closes its tab** (`/exit` or Ctrl+C twice in the Native view):
+  1. The tab stays open, stopped.
+  2. Press Enter in it to resume the same session.
+  - A shell's tab still closes on `exit`.
+
 ## 1.9.0 (2026-12-04)
 
 ### New
