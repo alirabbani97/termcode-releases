@@ -5,6 +5,41 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.9.0 (2026-12-04)
+
+### New
+- **termcode keeps a log**, to send when something goes wrong: <!-- show: settings-about -->
+  - <!-- icon: page --> One line per event, with the time: tabs starting and ending, Chat ⇄ Native switches, restarts, updates, voice, errors.
+  - Never your prompts, Claude's replies, your files or your account.
+  - It's `termcode.log` in termcode's data folder (`~/.local/share/termcode`, `%APPDATA%\termcode`). Past 5 MB the older part moves to `termcode.log.1`.
+  - Settings → About → **Open log** shows it in your file manager.
+  - **Copy log** copies its last 500 lines, to paste into a message.
+  - Linux: what other programs print (graphics drivers) now goes to `~/.local/state/termcode/output.log`.
+- **The image store cleans up after itself**: <!-- show: settings-general -->
+  - <!-- icon: grid --> Images you paste or drop into a chat are kept in termcode's `images` folder.
+  - A minute after termcode opens, images older than 30 days that no asset, pin or note uses are removed.
+  - Settings → General → Image store shows how many there are and their size.
+  - **Clean up now** does the same at once. It asks first, saying how many and how much.
+
+### Improved
+- **Settings → General**: <!-- show: settings-general -->
+  - Appearance shows each theme as a small picture in its own colours. Click one to switch.
+  - **Check for updates** checks termcode and Claude Code at once.
+  - Each shows its version, what the check found (up to date, an update, or couldn't check) and its Update button.
+  - The update buttons in About and Claude tabs are gone. About keeps the version.
+  - In Commands, "Check for updates" checks both too.
+- **Resources sets the app apart from your workspaces**: <!-- show: resources -->
+  - The app's own row is "termcode app", with its icon and an edge, under its own heading.
+  - Your workspaces follow under theirs, so a workspace called "termcode" isn't taken for it.
+  - Hover the app's row for what it counts: the window, terminal hosts and helpers like the voice engine.
+  - <!-- icon: ram --> A workspace's footer says its figures are its tabs'.
+  - Memory guard notices say "The termcode app" too.
+
+### Fixed
+- **Voice starts on every PC**:
+  - Claude Code's new "trust this folder?" screen selects "No, exit" first, so voice stopped at once.
+  - termcode now picks "Yes".
+
 ## 1.8.0 (2026-12-04)
 
 ### New
