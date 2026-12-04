@@ -5,6 +5,13 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.9.2 (2026-12-04)
+
+### Fixed
+- **Usage shows your plan's real name** (e.g. Ultra, not Max):
+  - The same name Claude Code shows in its own header.
+  - Read from Claude Code's saved account details; Max, Pro and the others as before when there's none.
+
 ## 1.9.1 (2026-12-04)
 
 ### Fixed
