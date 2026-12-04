@@ -21,7 +21,7 @@
 
 No admin rights are needed: termcode installs for your user only. Prefer no installer? Use **[termcode-windows-x64.zip](https://github.com/alirabbani97/termcode-releases/releases/latest/download/termcode-windows-x64.zip)**, the portable copy: unzip it anywhere you can write to and run `termcode.exe`.
 
-**Updates are automatic.** Every release has a version number (see the [changelog](CHANGELOG.md) for what each one brought). When a new version is out, an **Update** button appears in the tab row. Click it, then **Restart now**. Settings → About shows the version you have.
+**Updates are automatic.** Every release has a version number (see the [changelog](CHANGELOG.md) for what each one brought). When a new version is out, an **Update** button appears in the tab row. Click it, then **Restart now**. Settings → General → **Check for updates** checks termcode and Claude Code at once, with each one's version.
 
 ---
 
@@ -54,7 +54,7 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **Quitting asks first** when tabs are busy, listing what is running and what is idle; every tab resumes next time.
 - **Colour-coded workspaces**, and badges when a background workspace is waiting on you.
 - **Workspace profiles**, each with its own coloured icon: Standard, Heavy (local LLMs, image and video work), Research and Tasking (long unattended jobs). A profile sets how a workspace sleeps, alerts, auto-continues and keeps the PC awake. Pick one from its icon, its header, its menu, or Settings → Workspace profiles.
-- **Resource monitor**: CPU, RAM, GPU and VRAM per workspace, in a compact footer on its card. A Resources view shows every process each tab started, with *End process*.
+- **Resource monitor**: CPU, RAM, GPU and VRAM per workspace, in a compact footer on its card. A Resources view shows every process each tab started, with *End process*, and the termcode app's own use apart from the workspaces.
 - Folder, repo and git branch in each tab's header.
 
 ### Sidebar
@@ -68,11 +68,13 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 ### Everything else
 - **Notifications**: sounds when Claude needs you (repeating until you're back) and a chime when a reply finishes in a tab you aren't looking at, plus Windows notifications.
 - **Command palette** (Ctrl+Shift+P), VS Code-style shortcuts, and a built-in guide (press `?`).
-- **Themes**: termcode (high-contrast black and white), Claude Light and Claude Dark. Whole-UI zoom too.
+- **Themes**: termcode (high-contrast black and white), Claude Light and Claude Dark, picked from small previews in Settings. Whole-UI zoom too.
+- **Image store clean-up**: pasted and dropped images that nothing uses any more go after 30 days by themselves, or now from Settings (it asks first).
+- **A log for troubleshooting**: what termcode did (tabs, view switches, updates, errors; never your prompts or files). Settings → About opens it or copies its end to send.
 - A **viewer and editor** for text files that docks beside the chat, widens over the window, or tucks into the status line: Markdown rendered; `.txt`, logs, config and code as they are, with line numbers; binary files refused, very large ones shown in part. File paths in the chat are clickable.
 - A **welcome tour** on the first run (Help → Welcome tour any time).
 - **Automatic updates** from this page, each a numbered version with a [changelog](CHANGELOG.md). After an update, a notification offers **What's new**, and **Show me** points at each change to the window.
-- **Safer on a busy PC**: a warning when memory runs low (naming the biggest process), and a Claude Code update that termcode can't read yet falls back to Claude's own screen instead of breaking.
+- **Safer on a busy PC**: a memory guard that warns when termcode, a tab or the PC's free memory passes a limit (and saves a report), a prompt after an unexpected close, and a Claude Code update that termcode can't read yet falls back to Claude's own screen instead of breaking.
 
 ---
 
@@ -91,7 +93,7 @@ termcode is one app for Windows and Linux (Ubuntu): the same features and versio
 
 ## Your data
 
-Workspaces and settings live in `%APPDATA%\termcode`. Uninstalling (Windows Settings → Apps → termcode) leaves them in place. If termcode doesn't open, the reason is in `%APPDATA%\termcode\termcode.log`.
+Workspaces, settings, pasted images and the log live in `%APPDATA%\termcode`. Uninstalling (Windows Settings → Apps → termcode) leaves them in place. If termcode doesn't open, the reason is in `%APPDATA%\termcode\termcode.log` (Settings → About → **Open log** shows it).
 
 ## Feedback
 
