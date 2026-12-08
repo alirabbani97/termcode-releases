@@ -5,6 +5,15 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.9.3 (2026-12-08)
+
+### Fixed
+- **Switching Chat ⇄ Native resumes the right conversation** after `/clear` or `/resume` in the
+  Native view:
+  1. Those move Claude to another session; the tab now follows it.
+  2. Before, a switch or restart went back to the session the tab started in, an older chat.
+  - The Chat view already followed `/clear`.
+
 ## 1.9.2 (2026-12-04)
 
 ### Fixed
