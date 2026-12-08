@@ -5,6 +5,24 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.9.4 (2026-12-08)
+
+### Fixed
+- **Claude's hooks and tools find your programs** when termcode starts from the desktop:
+  1. termcode reads your shell's PATH once at start (nvm, pyenv and the like from `.bashrc`).
+  2. Before, a hook that runs `node` could fail with "hook failed, exit 127".
+  - Linux only; Windows already gets the full PATH.
+- **No crash when picking a model in a tab that just woke**:
+  - The model picker closes when a sleeping tab wakes.
+  - Until Claude lists its models, the picker does nothing.
+- **Voice keeps what you said**:
+  - Esc stops recording; the words stay in the input.
+  - Typing, sending, switching tabs or leaving the window also stop it and keep the words.
+- **Voice says why when it doesn't start recording**:
+  1. A notice says the recorder didn't start: check the microphone.
+  2. termcode's log gets Claude's hidden screen at that moment.
+  3. Holding Space after a failure no longer starts it again and again.
+
 ## 1.9.3 (2026-12-08)
 
 ### Fixed
