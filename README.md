@@ -37,7 +37,7 @@ No admin rights are needed: termcode installs for your user only. Prefer no inst
 - **Rewind.** Take the conversation, the code, or both back to any earlier message.
 - **Resume any session.** A searchable list of your past Claude Code sessions for the folder.
 - **Find** (Ctrl+F) across the chat and its steps, plus copy and pin on any message, and **Go to line** (Ctrl+G).
-- **Voice input.** Click the mic under the input (or hold Space in it) and talk; your words go in at the cursor for you to edit and send. It uses Claude Code's own dictation, so it needs a Claude.ai login. Settings → Voice turns it off or picks when its engine starts.
+- **Voice input.** Click the mic under the input (or hold Space in it) and talk; your words go in at the cursor for you to edit and send (Esc stops it and keeps them). It uses Claude Code's own dictation, so it needs a Claude.ai login. Settings → Voice turns it off or picks when its engine starts.
 - **Annotate images** from Assets: rectangles, ellipses, arrows, freehand and numbered notes, sent to Claude with the original and the list of notes.
 
 ### Claude's own screen, one click away (Native view)
