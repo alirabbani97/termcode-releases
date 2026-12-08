@@ -5,6 +5,16 @@ Every termcode version, newest first. Windows downloads start at 1.0.0, on the
 are listed here for the record. The same versions run on Linux (Ubuntu). An installed termcode
 offers each new version through the **Update** button in the tab row.
 
+## 1.10.0 (2026-12-08)
+
+### New
+- **Zoom in the image viewer**: <!-- show: assets -->
+  1. Ctrl + scroll zooms in on the pointer; a double-click zooms in there too.
+  2. Ctrl + `=` and Ctrl + `-` zoom in and out; Ctrl + `0` fits the whole image again.
+  3. The `−` / % / `+` buttons next to Undo do the same; click the % to fit.
+  4. Zoomed in, scroll moves up and down, Shift + scroll sideways, or drag with the middle button.
+  - Up to 400% of the image's own pixels. Marks grow with it, and you can draw while zoomed.
+
 ## 1.9.4 (2026-12-08)
 
 ### Fixed
